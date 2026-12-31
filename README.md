@@ -98,3 +98,10 @@ bun run build
 Cloudflare向けのアダプターを設定してるよ。`wrangler.jsonc`では、`dist/_worker.js/index.js`をエントリーポイント、`dist/`を静的ファイルの置き場所にしてる！`package.json`にはデプロイ用のスクリプトは入ってないよ。
 
 外部記事を取得するのはページを生成するとき！公開サイトの一覧に新しい記事を反映したいなら、もう一度ビルドしてね〜。
+
+## Discordへの新着通知
+
+GitHub Actions のリポジトリシークレット `DISCORD_WEBHOOK_URL` に Discord の Webhook URL を登録する。
+`main` でブログ記事を追加したときや下書きを公開したとき、本番 RSS への反映を最大10分待ってタイトルと記事URLを送信する。既存記事の編集と外部記事は対象外。ファイル名の変更は新規記事として扱う。
+
+通知に失敗した場合は Actions → Blog to Discord → Run workflow で `main` を選び、未送信の記事ID（例 `20261231`）を指定する。手動実行やジョブの再実行では同じ通知を再送できる。

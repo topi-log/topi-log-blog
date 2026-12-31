@@ -1,0 +1,31 @@
+name: Blog to Discord
+on:
+  push:
+    branches: [main]
+    paths: ['src/content/blog/**/*.md']
+  workflow_dispatch:
+    inputs:
+      article:
+        description: 公開済み記事のファイル名（拡張子なし、再実行すると再通知）
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  notify:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - run: python3 -m pip install PyYAML==6.0.2
+      - run: python3 scripts/blog_discord.py
+        env:
+          BEFORE: ${{ github.event.before }}
+          ARTICLE: ${{ inputs.article }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
