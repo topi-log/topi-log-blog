@@ -35,11 +35,11 @@ const tocHeadings = headings.filter((h) => h.depth <= 3);
 		<!-- 目次 -->
 		{tocHeadings.length > 0 && (
 			<div class="bg-white shadow-md mb-6">
-				<button id="toc-toggle" class="w-full px-5 py-3 text-xs font-medium text-gray-400 tracking-widest cursor-pointer flex items-center justify-between bg-transparent border-0">
+				<button id="toc-toggle" aria-expanded="false" aria-controls="toc-list" class="w-full px-5 py-3 text-xs font-medium text-gray-400 tracking-widest cursor-pointer flex items-center justify-between bg-transparent border-0">
 					目次
-					<span id="toc-chevron" class="text-gray-300 text-xs">▲</span>
+					<span id="toc-chevron" class="text-gray-300 text-xs">▼</span>
 				</button>
-				<ol id="toc-list" class="flex flex-col gap-1.5 px-5 pb-4">
+				<ol id="toc-list" style="display: none" class="flex flex-col gap-1.5 px-5 pb-4">
 					{tocHeadings.map((h) => (
 						<li style={`padding-left: ${(h.depth - 1) * 12}px`}>
 							<a href={`#${h.slug}`} class="text-sm text-sky-500 hover:text-sky-700 no-underline transition-colors">
@@ -137,6 +137,7 @@ const tocHeadings = headings.filter((h) => h.depth <= 3);
 
 	toggle?.addEventListener('click', () => {
 		const isOpen = list?.style.display !== 'none';
+		toggle.setAttribute("aria-expanded", String(!isOpen));
 		if (list) list.style.display = isOpen ? 'none' : 'flex';
 		if (chevron) chevron.textContent = isOpen ? '▼' : '▲';
 	});
