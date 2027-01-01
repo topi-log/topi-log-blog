@@ -38,6 +38,7 @@ const slides = defineCollection({
 	schema: z.object({
 		title: z.string(),
 		event: z.string().optional(),
+		coverByline: z.string().optional(),
 		eventUrl: z.string().url().optional(),
 		description: z.string().optional(),
 		draft: z.boolean().optional(),

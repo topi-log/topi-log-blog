@@ -1,0 +1,237 @@
+---
+title: 気になった横文字を1つ調べて発表するLT会
+coverByline: 52期 とぴ
+draft: false
+---
+import icon from '@/assets/icon01.png';
+import './work-words.css';
+import repo from './rails-1.png';
+import releases from './rails-2.png';
+import latest from './rails-3.png';
+import versions from './rails-4.png';
+
+{/* layout: image */}
+
+<Image src={repo} alt="RailsのGitHubリポジトリ" loading="eager" format="png" />
+
+---
+
+{/* layout: image */}
+
+<Image src={releases} alt="右下のReleases欄に赤枠" loading="eager" format="png" />
+
+---
+
+{/* layout: image */}
+
+<Image src={latest} alt="Railsのリリース一覧、Latestは8.1.4.1" loading="eager" format="png" />
+
+---
+
+{/* layout: image */}
+
+<Image src={versions} alt="左側のバージョン番号の一覧に赤枠" loading="eager" format="png" />
+
+---
+
+{/* layout: center */}
+
+リリースにはバージョンをつける
+
+<div class="rails-latest">Ruby on Rails の最新版（2026/12/30時点）</div>
+
+<div class="version-number">8.1.4.1</div>
+
+---
+
+<div class="rails-parts">
+  <div><strong>8</strong>メジャー</div>
+  <div><strong>1</strong>マイナー</div>
+  <div><strong>4</strong>パッチ</div>
+  <div><strong>1</strong>？</div>
+</div>
+
+---
+
+<div class="rails-parts">
+  <div><strong>8</strong>メジャー</div>
+  <div><strong>1</strong>マイナー</div>
+  <div><strong>4</strong>パッチ</div>
+  <div><strong>1</strong>？</div>
+</div>
+
+<div class="topic">セマンティックバージョニング</div>
+
+---
+
+<div class="rails-parts">
+  <div><strong>8</strong>メジャー</div>
+  <div><strong>1</strong>マイナー</div>
+  <div><strong>4</strong>パッチ</div>
+  <div><strong>1</strong>？</div>
+</div>
+
+<div class="topic">セマンティックバージョニング</div>
+
+<div class="reaction">わかるようでわからん</div>
+
+---
+
+{/* layout: center */}
+
+**セマンティックバージョニング**
+
+<div class="event-subtitle">気になった横文字を1つ調べて発表するLT会</div>
+
+---
+
+# 自己紹介
+
+<Columns ratio="1:3" align="center">
+  <Image src={icon} alt="とぴ" width={250} loading="eager" />
+  <div class="profile">
+    **RUNTEQ 52期 とぴ**
+
+    受講期間　2023/12〜2024/10
+
+    第7回RUNTEQ祭運営
+
+    業務中、知らない単語が出てきたら<br />知った顔してググってます
+  </div>
+</Columns>
+
+---
+
+{/* layout: center */}
+
+**セマンティックバージョニング**
+
+---
+
+# 今が 7.0.0 だとしたら？
+
+---
+
+# 今が 7.0.0 だとしたら？
+
+<div class="release-list">
+  <div><strong>7.0.1</strong><b>パッチ</b>今までの使い方を壊さずにバグを修正</div>
+</div>
+
+---
+
+# 今が 7.0.0 だとしたら？
+
+<div class="release-list">
+  <div><strong>7.0.1</strong><b>パッチ</b>今までの使い方を壊さずにバグを修正</div>
+  <div><strong>7.1.0</strong><b>マイナー</b>今までの使い方を残して機能を追加</div>
+</div>
+
+---
+
+# 今が 7.0.0 だとしたら？
+
+<div class="release-list">
+  <div><strong>7.0.1</strong><b>パッチ</b>今までの使い方を壊さずにバグを修正</div>
+  <div><strong>7.1.0</strong><b>マイナー</b>今までの使い方を残して機能を追加</div>
+  <div><strong>8.0.0</strong><b>メジャー</b>今までの使い方ができなくなる変更</div>
+</div>
+
+---
+
+# 今が 7.0.0 だとしたら？
+
+<div class="release-list">
+  <div><strong>7.0.1</strong><b>パッチ</b>今までの使い方を壊さずにバグを修正</div>
+  <div><strong>7.1.0</strong><b>マイナー</b>今までの使い方を残して機能を追加</div>
+  <div><strong>8.0.0</strong><b>メジャー</b>今までの使い方ができなくなる変更</div>
+</div>
+
+更新したあとも、**今まで書いたコードがそのまま動くか？**
+
+<small>※ 実際の番号の付け方は、プロジェクトの開発ルールによって異なります</small>
+
+---
+
+# Rails 8.1.4 のひとつ前は？
+
+<div class="release-comparison">
+  <div><small>2026/07/29</small>8.1.<strong>3</strong>.1</div>
+  <span>→</span>
+  <div><small>2026/09/24</small>8.1.<strong>4</strong></div>
+</div>
+
+3つ目の数字が 3 → 4　**パッチリリース**
+
+[1 TB を超えるサイズを表示するときのエラーを修正](https://github.com/rails/rails/releases/tag/v8.1.4)
+
+---
+
+{/* layout: center */}
+
+Rails最新版
+
+<div class="latest-number">8.1.4.1</div>
+
+---
+
+{/* layout: center */}
+
+Rails最新版
+
+<div class="latest-number">8.1.4<span class="suffix">.1<span>？</span></span></div>
+
+---
+
+# 4つ目の数字は標準のルールにはない
+
+<div class="release-comparison">
+  <div><small>パッチリリース</small>8.1.4</div>
+  <span>→</span>
+  <div><small>セキュリティリリース</small>8.1.4<strong>.1</strong></div>
+</div>
+
+Rails では、脆弱性の修正だけを出すときに<br />パッチの後ろに **もう1つ数字をつける**
+
+[8.1.4.1 では21件の脆弱性を修正](https://rubyonrails.org/2026/11/4/Rails-8.0.5.2-and-8.1.4.1-have-been-released)
+
+---
+
+{/* layout: center */}
+
+「セマンティック」とは
+
+---
+
+{/* layout: center */}
+
+<div class="meaning"><span>semantic<small>セマンティック</small></span> = 意味に関する</div>
+
+---
+
+# セマンティック◯◯
+
+<div class="semantic-examples">
+  <div>
+    <strong>セマンティックHTML</strong>
+    <div>要素の役割<br /><small>見出しには &lt;h1&gt;、段落には &lt;p&gt; を使う</small></div>
+  </div>
+  <div>
+    <strong>セマンティックカラー</strong>
+    <div>色に持たせる役割<br /><small>「赤」ではなく「エラーの色」として指定する</small></div>
+  </div>
+  <div>
+    <strong>セマンティックWeb</strong>
+    <div>機械が読み取れるデータ同士の関係<br /><small>「とぴ」は「このLT会」の「登壇者」</small></div>
+  </div>
+</div>
+
+---
+
+{/* layout: end */}
+
+# ご清聴ありがとうございました
+
+気になった横文字を1つ調べて発表するLT会
+
+とぴ

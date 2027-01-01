@@ -29,7 +29,7 @@ const { Content } = await render(entry);
 		<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&display=swap" />
 	</Fragment>
 	<SlideViewer title={title}>
-		<CoverSlide title={title} date={date} event={event} />
+		<CoverSlide byline={entry.data.coverByline} title={title} date={date} event={event} />
 		<Content components={slideComponents} />
 	</SlideViewer>
 

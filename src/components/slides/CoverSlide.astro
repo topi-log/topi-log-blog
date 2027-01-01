@@ -5,15 +5,16 @@ interface Props {
 	title: string;
 	date: Date;
 	event?: string;
+	byline?: string;
 }
 
-const { title, date, event } = Astro.props;
+const { title, date, event, byline } = Astro.props;
 ---
 
 <section class="slide slide--cover" data-layout="cover">
 	<h1>{title}</h1>
 	<div class="slide-cover-meta">
 		{event && <p class="slide-cover-event">{event}</p>}
-		<p><FormattedDate date={date} /> / とぴ</p>
+		<p>{byline ?? <><FormattedDate date={date} /> / とぴ</>}</p>
 	</div>
 </section>

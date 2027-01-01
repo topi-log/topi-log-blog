@@ -1,0 +1,89 @@
+.slide-track:has(.rails-latest) {
+  .slide { font-family: var(--font-sans); font-size: 32px; color: #374151; }
+  .slide--cover h1 { font-size: 49px; }
+  .slide--cover .slide-cover-meta { font-size: 36px; }
+  .slide--image { padding: 0; background: #0d1117; }
+  .slide--image::after { display: none; }
+  .slide--image img { width: 100%; height: 100%; object-fit: contain; }
+  .slide--default h1 {
+    font-size: 46px;
+    padding: 0 0 20px;
+    border: none;
+    border-bottom: 2px solid #e0f2fe;
+  }
+  .slide--center { font-size: 54px; }
+  .slide--end h1 { margin-bottom: 36px; }
+  .rails-latest { font-size: 32px; font-weight: 400; margin-top: 52px; }
+  .version-number {
+    text-align: center;
+    font-size: 90px;
+    font-weight: 700;
+    color: #0369a1;
+    line-height: 1.3;
+  }
+  .rails-parts {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    text-align: center;
+    margin: 70px 0 24px;
+    font-weight: 700;
+  }
+  .rails-parts strong {
+    display: block;
+    position: relative;
+    font-size: 112px;
+    line-height: 1.3;
+    margin-bottom: 20px;
+  }
+  .rails-parts > div + div strong::before {
+    content: ".";
+    position: absolute;
+    left: 0;
+    transform: translateX(-50%);
+  }
+  .event-subtitle { font-size: 30px; font-weight: 400; }
+  .topic, .reaction { text-align: center; font-weight: 700; font-size: 42px; }
+  .topic { color: #0369a1; font-size: 50px; }
+  .latest-number { font-size: 104px; line-height: 1.3; margin-bottom: 80px; }
+  .latest-number .suffix {
+    position: relative;
+    color: #0369a1;
+    border-bottom: 6px solid currentColor;
+  }
+  .latest-number .suffix span {
+    position: absolute;
+    top: calc(100% + 12px);
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 68px;
+  }
+  .release-comparison {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    text-align: center;
+    font-size: 96px;
+    font-weight: 700;
+    margin: 36px 0;
+  }
+  .release-comparison small { display: block; font-size: 28px; font-weight: 400; }
+  .release-comparison span { font-size: 54px; margin-top: 44px; }
+  .slide:has(.release-comparison) > p { text-align: center; }
+  .semantic-examples { width: 95%; margin: auto; }
+  .semantic-examples > div {
+    display: grid;
+    grid-template-columns: 390px 1fr;
+    align-items: center;
+    padding: 24px 0;
+  }
+  .semantic-examples > div + div { border-top: 2px solid #e0f2fe; }
+  .semantic-examples small { color: #526174; font-size: 26px; }
+  .release-list { display: grid; gap: 24px; margin: 12px 0; font-size: 29px; }
+  .release-list > div { display: grid; grid-template-columns: 145px 225px 1fr; align-items: baseline; }
+  .release-list strong, .release-list a { font-size: 36px; font-weight: 700; }
+  .meaning { font-size: 66px; }
+  .meaning span { position: relative; border-bottom: 4px solid #0369a1; }
+  .meaning small { position: absolute; top: 115%; left: 0; width: 100%; font-size: 30px; color: #0369a1; }
+  .profile { display: grid; gap: 22px; text-align: left; }
+  .profile strong { font-size: 44px; }
+}
