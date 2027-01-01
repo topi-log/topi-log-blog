@@ -22,7 +22,7 @@ const { title, event, eventUrl, description } = entry.data;
 const { Content } = await render(entry);
 ---
 
-<BaseLayout title={`${title} | ${SITE_TITLE}`} description={description ?? title}>
+<BaseLayout ogImage={`/og/slides/${Astro.params.slug}.png`} title={`${title} | ${SITE_TITLE}`} description={description ?? title}>
 	<Fragment slot="head">
 		<link rel="preconnect" href="https://fonts.googleapis.com" />
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />

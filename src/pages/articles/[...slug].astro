@@ -38,6 +38,7 @@ const { Content, headings } = await render(entry);
 ---
 
 <BlogPost
+	ogImage={`/og/articles/${Astro.params.slug}.png`}
 	title={entry.data.title}
 	pubDate={pubDate}
 	tags={entry.data.tags}

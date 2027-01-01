@@ -3,12 +3,13 @@ import '@/styles/global.css';
 import { SITE_TITLE } from '@/consts';
 
 interface Props {
+	ogImage?: string;
 	title: string;
 	description: string;
 }
 
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
-const ogpImageURL = new URL('/ogp.png', Astro.site);
+const ogpImageURL = new URL(Astro.props.ogImage ?? '/ogp.png', Astro.site);
 
 const { title, description } = Astro.props;
 ---
